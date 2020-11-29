@@ -27,13 +27,13 @@ _This service uses AWS Cloud Computing services for deployment and **passive? Ac
 
 _Issues like server anomalies will be investigated and reported depending on the significance of the issue._
 
-### Consequences for not meeting service obligations
+### _Consequences for not meeting service obligations_
 
 _Skal vi have denne her?_
 
-### Escape clauses or constraints
+### _Escape clauses or constraints_
 
-If contaminated with covid-19 the assignment can be delayed.
+_If contaminated with covid-19 the assignment can be delayed._
 
 ---
 
