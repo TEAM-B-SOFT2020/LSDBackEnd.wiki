@@ -15,9 +15,21 @@ We expect the service to be fairly fast after deployment. The response time is p
 
 ### Procedure for reporting problems
 
+_In case of severe reported issues, a hotfix will be released as soon as possible. Minor issues will be a part of the next patch together with a changelog._
+
+_A report will be written in case of a system breach or data leak making sure a solution to the problem is initiated with a high priority. 
+
+_If third party resources are out of service the client will be notified._
+
 ### Monitoring and reporting
 
+_This service uses AWS Cloud Computing services for deployment and **passive? Active?** monitoring. This monitoring consist of **{stuff}** and additional logging._
+
+_Issues like server anomalies will be investigated and reported depending on the significance of the issue._
+
 ### Consequences for not meeting service obligations
+
+_Skal vi have denne her?_
 
 ### Escape clauses or constraints
 
