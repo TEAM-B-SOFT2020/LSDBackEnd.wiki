@@ -17,7 +17,7 @@ We expect the service to be fairly fast after deployment. The response time is p
 
 _In case of severe reported issues, a hotfix will be released as soon as possible. Minor issues will be a part of the next patch together with a changelog._
 
-_A report will be written in case of a system breach or data leak making sure a solution to the problem is initiated with a high priority. 
+_A report will be written in case of a system breach or data leak making sure a solution to the problem is initiated with a high priority._ 
 
 _If third party resources are out of service the client will be notified._
 
