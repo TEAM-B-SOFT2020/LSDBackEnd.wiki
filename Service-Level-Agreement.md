@@ -27,10 +27,3 @@ This service uses the module [Express Status Monitoring](https://github.com/Rafa
 This monitoring consist of CPU Usage, Memory Usage, One Minute Load Average, Response Time etc.
 
 Issues like server anomalies will be investigated and reported depending on the significance of the issue.
-
----
-
-Uptime/availability (usually percentage of all time)
-Mean response time (average time to serve answer)
-Mean time to recover ( time to recover after outage)
-Failure frequency (number of failures/ timeouts over time)
